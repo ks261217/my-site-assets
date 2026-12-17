@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Potta+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&display=swap');
+
+
+#pdfContent{
+    color:#333333;
+  font-family: "Yuji Syuku", serif;
+  font-weight: 400;
+  /* font-family: "Potta One", system-ui; */
+  /* font-weight: 400; */
+}
+
+#renderTitle{
+    /* text-shadow: 0 0 5px #000000; */
+    /* text-shadow: 0 0 15px #000000; */
+  -webkit-text-stroke: 4px #553333;
+    color:#553333;
+}
+
+.category-title{
+    background:#773333;
+    color:#ffffff;
+    font-family:'Noto Serif JP',serif;
+    font-weight:900;
+}
+
+.item-line{
+    border-bottom:2px dotted #773333;
+}
+
+.item-name,
+.item-price{
+    /* text-shadow: 0 0 5px #000000; */
+    /* text-shadow: 0 0 15px #000000; */
+    color:#553333;
+    font-family:'Noto Serif JP',serif;
+    font-weight:900;}
+
+/* 追加：画像の雰囲気調整 */
+.item-image img{
+    border-radius:10px;
+    filter:contrast(1.05) saturate(1.1);
+}

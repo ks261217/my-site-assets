@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Opti:wght@400;700&family=Zen+Antique&display=swap');
+
+
+/* 全体 */
+#pdfContent{
+    color:#ff00ff;
+  font-family: "Kaisei Opti", serif;
+}
+
+/* メインタイトル */
+#renderTitle{
+  font-weight: 700;
+    text-shadow: 0 0 15px #ffffff;
+    color:#333333;
+}
+
+/* カテゴリタイトル */
+.category-title{
+    background:#333333;
+    color:#ffffff;
+  font-weight: 700;
+}
+
+.item-line{
+    border-bottom:2px solid #dddddd;
+}
+
+/* 品名・価格 */
+.item-name,
+.item-price{
+    font-weight:700;
+    color:#333333;
+}
+
+/* 追加：画像の雰囲気調整 */
+.item-image img{
+    border-radius:10px;
+    filter:contrast(1.05) saturate(1.1);
+}

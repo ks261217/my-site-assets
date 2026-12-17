@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap');
+
+
+#pdfContent{
+    color:#451a03;
+    font-family:'Noto Sans JP',sans-serif;
+}
+
+#renderTitle{
+    font-weight:900;
+  font-family: "Mochiy Pop P One", sans-serif;
+  font-weight: 400;
+}
+
+.category-title{
+    background:#78350f;
+    color:#fff;
+    font-weight:700;
+  font-family: "Mochiy Pop P One", sans-serif;
+  font-weight: 400;
+}
+
+.item-line{
+    border-bottom:2px dotted #78350f;
+}
+
+.item-name,
+.item-price{
+    font-weight:700;
+}
